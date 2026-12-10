@@ -133,6 +133,31 @@ const page = () => {
                 </div>
               </div>
             </li>
+                        <li>
+              <div className="team-card">
+                <div className="team-image">
+                  <div className="img-container">
+                    <img
+                      src="/assets/img/RENATA.jpg"
+                      className="img-fluid"
+                      alt="Limitless Marketing"
+                    />
+                  </div>
+                  <div className="name-container">
+                    <h4>Renata Agostini</h4>
+                    <h5>Operations Coordinator and Donor Support Officer</h5>
+                  </div>
+                </div>
+                <div className="team-content">
+                  <p>
+                  With a career spanning journalism, charity initiatives, and fast-paced operational management, Renata ensures our campaigns run with strategic precision and genuine human connection.
+                  </p>
+                  <p>
+                  As Operations Coordinator and Donor Support Officer at Limitless Marketing, she leads campaign logistics, site selection, and performance reporting while serving as a trusted bridge between clients, field teams, and new donors. Known as a true people person, she fosters a supportive office culture and clear stakeholder communication that delivers sustainable, purpose-driven results.
+                  </p>
+                </div>
+              </div>
+            </li>
           </ul>
         </div>
       </section>
